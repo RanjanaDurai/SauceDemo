@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN" monitorInterval="30">
+
+    <!--
+        status="WARN" → Log4j's OWN internal messages only show at WARN+
+                        (suppresses Log4j startup noise in your console)
+        monitorInterval → re-reads this file every 30s without restart
+    -->
+
+    <Properties>
+        <!-- Reusable pattern: timestamp | level | thread | class | message -->
+        <!-- %-5level pads level to 5 chars so columns align: INFO , WARN , ERROR -->
+        <Property name="LOG_PATTERN">%d{yyyy-MM-dd HH:mm:ss.SSS} | %-5level | %t | %logger{36} | %msg%n</Property>
+        <Property name="LOG_DIR">target/logs</Property>
+    </Properties>
+
+    <Appenders>
+
+        <!-- CONSOLE APPENDER: prints to terminal during local runs -->
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+        </Console>
+
+        <!-- FILE APPENDER: writes to a rolling log file
+             RollingFile → creates a new file when size or date threshold is hit
+             fileName    → current active log file
+             filePattern → naming pattern for archived (rolled) files
+             Policies    → WHEN to roll: on JVM startup (OnStartup) OR when
+                           file hits 10MB (SizeBasedTriggeringPolicy)
+             DefaultRolloverStrategy → keep max 5 archived files, then delete oldest
+        -->
+        <RollingFile name="FileAppender"
+                     fileName="${LOG_DIR}/automation.log"
+                     filePattern="${LOG_DIR}/automation-%d{yyyy-MM-dd}-%i.log.gz">
+            <PatternLayout pattern="${LOG_PATTERN}"/>
+            <Policies>
+                <OnStartupTriggeringPolicy/>
+                <SizeBasedTriggeringPolicy size="10MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="5"/>
+        </RollingFile>
+
+    </Appenders>
+
+    <Loggers>
+
+        <!-- Package-level logger: your framework classes log at DEBUG+ -->
+        <!-- This means DEBUG, INFO, WARN, ERROR all appear for com.saucedemo -->
+        <Logger name="com.saucedemo" level="DEBUG" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <!-- Selenium's own internal logs — set to WARN to suppress noise -->
+        <Logger name="org.openqa.selenium" level="WARN" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+        </Logger>
+
+        <!-- Root logger: everything else (third-party libs) at INFO+ -->
+        <Root level="INFO">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>

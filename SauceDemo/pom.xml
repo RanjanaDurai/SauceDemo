@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- ================================================================
+         PROJECT IDENTITY
+         groupId   : reverse-domain convention — your company or personal namespace
+         artifactId: the jar name Maven produces
+         version   : SNAPSHOT = still in development (not a release build)
+    ================================================================ -->
+    <groupId>com.saucedemo</groupId>
+    <artifactId>automation-framework</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <!-- ================================================================
+         GLOBAL PROPERTIES
+         Define versions once here. Every <version> tag below references
+         these. Change a version in ONE place — not scattered across 20 tags.
+         This is the "Don't Repeat Yourself" (DRY) principle applied to Maven.
+    ================================================================ -->
+    <properties>
+        
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>21</maven.compiler.release>
+
+        <!-- Dependency versions — single source of truth -->
+        <selenium.version>4.16.0</selenium.version>
+        <testng.version>7.8.0</testng.version>
+        <rest-assured.version>5.4.0</rest-assured.version>
+        <allure.version>2.27.0</allure.version>
+        <log4j.version>2.23.1</log4j.version>
+        <jackson.version>2.17.1</jackson.version>
+        <javafaker.version>1.0.2</javafaker.version>
+        <webdrivermanager.version>5.8.0</webdrivermanager.version>
+        <aspectj.version>1.9.22</aspectj.version>
+    </properties>
+
+    <dependencies>
+
+        <!-- ============================================================
+             SELENIUM 4 (WebDriver)
+             WHY Selenium 4 specifically:
+             - Native CDP (Chrome DevTools Protocol) support
+             - Built-in relative locators
+             - W3C protocol only (no legacy JSON Wire Protocol overhead)
+             - BiDi API for network interception (asked in senior interviews)
+             SCOPE: test — only available during test execution, not packaged
+        ============================================================ -->
+        <dependency>
+             <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.16.1</version>
+        </dependency>
+
+        <!-- ============================================================
+             WEBDRIVERMANAGER
+             WHY: Selenium 4.6+ has built-in driver management, BUT
+             WebDriverManager gives finer control — proxy settings, cache paths,
+             and offline mode (critical in corporate networks).
+             At 22 LPA you will be asked: "How do you handle driver binaries in CI?"
+             This is your answer.
+        ============================================================ -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>${webdrivermanager.version}</version>
+
+        </dependency>
+
+        <!-- ============================================================
+             TESTNG (Test Framework)
+             WHY TestNG over JUnit 5:
+             - Native parallel execution at method/class/suite level
+             - @DataProvider is cleaner than JUnit's @ParameterizedTest
+             - testng.xml gives suite-level control without code changes
+             - Allure integrates more naturally with TestNG listeners
+             This is the standard in 80%+ of Indian product startup QA stacks.
+        ============================================================ -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>${testng.version}</version>
+        </dependency>
+
+        <!-- ============================================================
+             REST ASSURED (API Testing)
+             WHY: Fluent DSL for HTTP — given/when/then reads like a spec.
+             At 22 LPA you MUST be able to write API tests alongside UI tests.
+             Interviewers will ask: "How do you get an auth token via API
+             and inject it into a UI test?" — this dependency enables that.
+        ============================================================ -->
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>rest-assured</artifactId>
+            <version>${rest-assured.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- ============================================================
+             ALLURE TESTNG (Reporting)
+             WHY Allure over ExtentReports:
+             - Open source, actively maintained
+             - Timeline, categories, environment tabs out-of-the-box
+             - @Step, @Attachment, @Description annotations are clean
+             - Integrates with GitHub Actions Pages for free hosted reports
+             The aspectj-weaver below is REQUIRED for @Step to work at runtime.
+        ============================================================ -->
+        <dependency>
+            <groupId>io.qameta.allure</groupId>
+            <artifactId>allure-testng</artifactId>
+            <version>${allure.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- ============================================================
+             LOG4J2 (Logging)
+             WHY: System.out.println is NOT acceptable at 22 LPA.
+             Log4j2 gives you log levels (DEBUG/INFO/WARN/ERROR),
+             file appenders, and rolling log files.
+             The API + Core pair is mandatory — API is the interface,
+             Core is the implementation.
+        ============================================================ -->
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-api</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-core</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.logging.log4j</groupId>
+            <artifactId>log4j-slf4j2-impl</artifactId>
+            <version>${log4j.version}</version>
+        </dependency>
+
+        <!-- ============================================================
+             JACKSON (JSON Parsing)
+             WHY: Test data will live in JSON files.
+             Jackson maps JSON files to Java POJOs automatically.
+             Also used to deserialise API responses in RestAssured tests.
+             databind is the main module — it pulls in core + annotations.
+        ============================================================ -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>${jackson.version}</version>
+        </dependency>
+
+        <!-- ============================================================
+             JAVA FAKER (Test Data Generation)
+             WHY: Hardcoded test data ("John", "test@test.com") is a code
+             smell visible to every senior reviewer.
+             Faker generates realistic, randomised data — names, emails,
+             addresses, credit cards — making tests data-independent.
+        ============================================================ -->
+        <dependency>
+            <groupId>com.github.javafaker</groupId>
+            <artifactId>javafaker</artifactId>
+            <version>${javafaker.version}</version>
+        </dependency>
+
+    </dependencies>
+
+    <!-- ================================================================
+         BUILD PLUGINS
+         This is where most juniors fall short. The dependencies above
+         just download jars. Plugins control HOW Maven runs your tests.
+    ================================================================ -->
+    <build>
+        <plugins>
+
+            <!-- ========================================================
+                 MAVEN SUREFIRE PLUGIN
+                 WHY: This is the plugin that actually RUNS your TestNG tests.
+                 Without explicit config, Maven uses an old default version
+                 that breaks with TestNG 7+ and Java 17+.
+                 Key configs:
+                 - suiteXmlFiles: points to your testng.xml (not hardcoded)
+                 - argLine: injects AspectJ weaver for Allure @Step to work
+                 - forkCount/reuseForks: controls parallel JVM forking
+            ========================================================= -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+                <configuration>
+                    <suiteXmlFiles>
+                        <suiteXmlFile>testng.xml</suiteXmlFile>
+                    </suiteXmlFiles>
+                    <!-- AspectJ weaver MUST be on the JVM argLine for
+                         Allure's @Step annotation to capture steps at runtime.
+                         Without this, your Allure report shows 0 steps. -->
+                    <argLine>
+                        -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
+                    </argLine>
+                    <!-- AFTER — safe: only sets env if -Denv was explicitly passed -->
+                    <systemPropertyVariables>
+                        <env>${env:-staging}</env>
+                    </systemPropertyVariables>
+                </configuration>
+                <dependencies>
+                    <!-- Pin AspectJ version to match allure-testng requirements -->
+                    <dependency>
+                        <groupId>org.aspectj</groupId>
+                        <artifactId>aspectjweaver</artifactId>
+                        <version>${aspectj.version}</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+
+            <!-- ========================================================
+                 MAVEN COMPILER PLUGIN
+                 Explicit pin ensures Java 21 features (records, sealed
+                 classes, pattern matching) compile correctly.
+                 Without this, Maven may silently downgrade to Java 5.
+            ========================================================= -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+                <configuration>
+                    <source>21</source>
+                    <target>21</target>
+                </configuration>
+            </plugin>
+
+            <!-- ========================================================
+                 ALLURE MAVEN PLUGIN
+                 WHY: Converts raw allure-results/ JSON files into the
+                 full HTML report via: mvn allure:report
+                 The reportVersion must match allure-testng version above.
+            ========================================================= -->
+            <plugin>
+                <groupId>io.qameta.allure</groupId>
+                <artifactId>allure-maven</artifactId>
+                <version>2.12.0</version>
+                <configuration>
+                    <reportVersion>${allure.version}</reportVersion>
+                    <resultsDirectory>${project.build.directory}/allure-results</resultsDirectory>
+                </configuration>
+            </plugin>
+
+        </plugins>
+    </build>
+
+</project>
