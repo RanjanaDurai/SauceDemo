@@ -38,6 +38,13 @@
         <javafaker.version>1.0.2</javafaker.version>
         <webdrivermanager.version>5.8.0</webdrivermanager.version>
         <aspectj.version>1.9.22</aspectj.version>
+        <poi.version>5.2.5</poi.version>
+        <poi-ooxml.version>5.2.5</poi-ooxml.version>
+
+        <env>staging</env> 
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>21</maven.compiler.release>
+
     </properties>
 
     <dependencies>
@@ -81,6 +88,17 @@
              - Allure integrates more naturally with TestNG listeners
              This is the standard in 80%+ of Indian product startup QA stacks.
         ============================================================ -->
+        <!-- Apache POI for Excel handling -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi</artifactId>
+            <version>${poi.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>${poi-ooxml.version}</version>
+        </dependency>
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>

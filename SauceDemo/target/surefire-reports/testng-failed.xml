@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite thread-count="4" parallel="methods" name="Failed suite [SauceDemo-Suite]" guice-stage="DEVELOPMENT" verbose="0">
-  <test thread-count="4" parallel="methods" name="Smoke(failed)" verbose="0">
+<suite thread-count="3" parallel="methods" data-provider-thread-count="4" name="Failed suite [SauceDemo-Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="3" parallel="methods" name="Smoke(failed)" verbose="0">
     <groups>
       <run>
-        <include name="smoke"/>
+        <include name="Smoke"/>
       </run>
     </groups>
     <classes>
@@ -12,7 +12,7 @@
         <methods>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="multiLoginTest" invocation-numbers="0 1 2 3 4"/>
+          <include name="multiLoginTest" invocation-numbers="6 7"/>
         </methods>
       </class> <!-- com.saucedemo.tests.LoginTests -->
     </classes>

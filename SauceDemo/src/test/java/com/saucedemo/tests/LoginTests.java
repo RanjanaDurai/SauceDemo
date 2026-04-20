@@ -1,29 +1,16 @@
 package com.saucedemo.tests;
+
 import com.saucedemo.base.BaseTest;
 import com.saucedemo.pages.LoginPage;
-
-import org.openqa.selenium.By;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.support.FindBy;
 import org.testng.Assert;
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
+import com.saucedemo.utils.DDTFileHandling;
 
-@Test(groups = {"smoke"})
+
 public class LoginTests extends BaseTest 
-{
-    protected WebDriver driver;
-
-    
-    @Test(dataProvider = "loginData")
-    public void multiLoginTest(String user, String pass) {
-        LoginPage lp = new LoginPage(getDriver()); 
-        lp.loginToApplication(user, pass);
-        Assert.assertEquals(driver.getTitle(),"Swag Labs", "Expected title should be 'Swag Labs' after successful login");
-        //Assert.assertTrue(driver.findElement(By.className("error-message-container error")).isDisplayed(), "Error message should be displayed for invalid credentials");
-        
-    }
-
+{        
+    //Basic Hardcoded DataProvider
     @DataProvider(name = "loginData", parallel = true)
     public Object[][] getData() {
         return new Object[][] {
@@ -31,9 +18,48 @@ public class LoginTests extends BaseTest
             {"WrongUser", "admin123"},  // Incorrect User
             {"standard_user", "wrongPass"},     // Incorrect Pass
             {"", ""},
+            {"problem_user",""},
+            {"performance_glitch_user",""},
+            {"error_user",""},
+            {"visual_user",""},
             {"locked_out_user","secret_sauce"}                    // Empty Fields
         };
-    }
-}
     
+    }
+
+    //DDT Parallel DataProvider
+    @DataProvider(name = "excelData", parallel = true)
+    public Object[][] getDataFromExcel() 
+    {
+        return DDTFileHandling.getTestData("LoginCredentials");
+    }
+
+    
+    @Test(dataProvider = "excelData", groups={"Smoke"})
+    public void multiLoginTest(String user, String pass, String expected, String Type) 
+    {
+        LoginPage lp = new LoginPage(getDriver());
+        lp.loginToApplication(user, pass);
+
+        switch (Type.toUpperCase()) {
+        case "URLCHECK":
+            Assert.assertTrue(getDriver().getCurrentUrl().contains(expected));
+            break;
+
+        case "ERRORCHECK":
+            Assert.assertTrue(lp.getErrorMessage().contains(expected));
+            break;
+
+        case "IMAGECHECK":
+            String actualSrc = lp.getFirstProductImageSrc();
+            Assert.assertTrue(actualSrc.contains(expected), 
+                "Image was expected to be broken for problem_user, but it loaded correctly!");
+            break;
+    
+        }
+
+    }
+
+    
+}
 
