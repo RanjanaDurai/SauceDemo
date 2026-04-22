@@ -11,6 +11,7 @@ import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 import com.saucedemo.utils.DDTFileHandling;
 import java.util.*;
+import java.util.stream.Collectors;
 
 public class ProductPageTests extends BaseTest
 {
@@ -93,6 +94,49 @@ public class ProductPageTests extends BaseTest
         Collections.sort(expectedList, Collections.reverseOrder()); 
         Assert.assertEquals(expectedList, productPage.getAllProductNames(), "Not sorted as expected");
         
+    }
+
+    @Test(dataProvider = "excelDataforSorting", groups = {"regression"})
+    public void verifyPerformanceSorting(String option, String cssSelector, String type, String order) 
+    {
+        ProductPage productPage = new ProductPage(getDriver());
+        productPage.selectSortOption(option);
+
+        List<String> actualData = productPage.getAttributesViaJS(cssSelector);
+
+        if (type.equalsIgnoreCase("numeric")) 
+        {
+            List<Double> actualPrices = actualData.stream()
+                                                  .map(Double::parseDouble)
+                                                  .collect(Collectors.toList());
+            
+            List<Double> expectedPrices = new ArrayList<>(actualPrices);
+            Collections.sort(expectedPrices);
+            if (order.equalsIgnoreCase("desc")) 
+            {
+                Collections.reverse(expectedPrices);
+            }
+            
+            Assert.assertEquals(actualPrices, expectedPrices, "Price sorting failed for: " + option);
+        } 
+        else 
+        {
+            List<String> expectedNames = new ArrayList<>(actualData);
+            Collections.sort(expectedNames);
+
+            if (order.equalsIgnoreCase("desc")) 
+            {
+                Collections.reverse(expectedNames);
+            }
+            
+            Assert.assertEquals(actualData, expectedNames, "Name sorting failed for: " + option);
+        }
+    }
+
+    @DataProvider(name = "excelDataforSorting", parallel = true)
+    public Object[][] getDataFromExcel() 
+    {
+        return DDTFileHandling.getTestData("LoginCredentials");
     }
 
 

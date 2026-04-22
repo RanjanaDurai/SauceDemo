@@ -5,6 +5,8 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+
 import java.util.Random;
 import java.util.stream.Collectors;
 import java.util.ArrayList;
@@ -165,6 +167,16 @@ public class ProductPage
         return driver.findElements(By.cssSelector(locator)).stream()
                     .map(e -> e.getText().replace("$", "")) 
                         .collect(Collectors.toList());
+    }
+
+    @SuppressWarnings("unchecked")
+    public List<String> getAttributesViaJS(String cssSelector) 
+    {
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+        String script = "return Array.from(document.querySelectorAll(arguments[0]))" +
+                        ".map(el => el.innerText.replace('$', '').trim());";
+        
+        return (List<String>) js.executeScript(script, cssSelector);
     }
     
 }

@@ -40,7 +40,7 @@
         <aspectj.version>1.9.22</aspectj.version>
         <poi.version>5.2.5</poi.version>
         <poi-ooxml.version>5.2.5</poi-ooxml.version>
-
+        <rest-assured.version>5.4.0</rest-assured.version>
         <env>staging</env> 
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>21</maven.compiler.release>
@@ -77,6 +77,11 @@
             <artifactId>webdrivermanager</artifactId>
             <version>${webdrivermanager.version}</version>
 
+        </dependency>
+        <dependency>
+            <groupId>io.rest-assured</groupId>
+            <artifactId>rest-assured</artifactId>
+            <version>${rest-assured.version}</version>
         </dependency>
 
         <!-- ============================================================
