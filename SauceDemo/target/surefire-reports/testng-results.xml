@@ -1,291 +1,308 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-18T01:18:26 IST" name="SauceDemo-Suite" finished-at="2026-04-18T01:19:13 IST" duration-ms="47357">
+  <suite started-at="2026-04-22T19:27:10 IST" name="Surefire suite" finished-at="2026-04-22T19:28:01 IST" duration-ms="50076">
     <groups>
+      <group name="regression">
+        <method signature="ProductPageTests.verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyPerformanceSorting" class="com.saucedemo.tests.ProductPageTests"/>
+      </group> <!-- regression -->
+      <group name="Regression">
+        <method signature="ProductPageTests.verifyAccurateProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyAccurateProductImage" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="ProductPageTests.verifySortingAscendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingAscendingPrices" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="ProductPageTests.verifySortingDescendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingDescendingPrices" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="ProductPageTests.verifySortingLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingLexicographicalOrder" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="ProductPageTests.verifySortingReverseLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingReverseLexicographicalOrder" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyToggleMenuOperation()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyToggleMenuOperation" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyValidProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyValidProductImage" class="com.saucedemo.tests.ProductPageTests"/>
+      </group> <!-- Regression -->
       <group name="Smoke">
-        <method signature="LoginTests.multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" name="multiLoginTest" class="com.saucedemo.tests.LoginTests"/>
+        <method signature="ProductPageTests.verifyProductPageTitle()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyProductPageTitle" class="com.saucedemo.tests.ProductPageTests"/>
       </group> <!-- Smoke -->
     </groups>
-    <test started-at="2026-04-18T01:18:26 IST" name="Smoke" finished-at="2026-04-18T01:19:13 IST" duration-ms="47300">
-      <class name="com.saucedemo.tests.LoginTests">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:28 IST" name="setup" finished-at="2026-04-18T01:18:39 IST" duration-ms="11394" status="PASS">
+    <test started-at="2026-04-22T19:27:10 IST" name="Surefire test" finished-at="2026-04-22T19:28:01 IST" duration-ms="50076">
+      <class name="com.saucedemo.tests.ProductPageTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:11 IST" name="setup" finished-at="2026-04-22T19:27:17 IST" duration-ms="6105" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:28 IST" name="setup" finished-at="2026-04-18T01:18:39 IST" duration-ms="11397" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:17 IST" name="productPageSetup" finished-at="2026-04-22T19:27:17 IST" duration-ms="549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifyAccurateProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:17 IST" name="verifyAccurateProductImage" finished-at="2026-04-22T19:27:18 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAccurateProductImage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:18 IST" name="tearDown" finished-at="2026-04-22T19:27:18 IST" duration-ms="549" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6889" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:28 IST" name="setup" finished-at="2026-04-18T01:18:39 IST" duration-ms="11551" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6880" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:28 IST" name="setup" finished-at="2026-04-18T01:18:39 IST" duration-ms="11551" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6901" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:40 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:18:52 IST" duration-ms="11969" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="5108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="4982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="5113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="5084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1415" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[problem_user]]>
+                <![CDATA[Price (high to low)]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA[.inventory_item_price]]>
               </value>
             </param>
             <param index="2">
               <value>
-                <![CDATA[/static/media/sl-404.168b1cce10384b857a6f.jpg]]>
+                <![CDATA[numeric]]>
               </value>
             </param>
             <param index="3">
               <value>
-                <![CDATA[VISUALCheck]]>
+                <![CDATA[desc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:40 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:18:51 IST" duration-ms="11764" status="PASS">
+        </test-method> <!-- verifyPerformanceSorting -->
+        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1412" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[locked_out_user]]>
+                <![CDATA[Price (low to high)]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA[.inventory_item_price]]>
               </value>
             </param>
             <param index="2">
               <value>
-                <![CDATA[Epic sadface: Sorry, this user has been locked out.]]>
+                <![CDATA[numeric]]>
               </value>
             </param>
             <param index="3">
               <value>
-                <![CDATA[ERRORCheck]]>
+                <![CDATA[asc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:40 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:18:57 IST" duration-ms="17690" status="PASS">
+        </test-method> <!-- verifyPerformanceSorting -->
+        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1312" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[performance_glitch_user
-]]>
+                <![CDATA[Name (A to Z)]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA[ .inventory_item_name]]>
               </value>
             </param>
             <param index="2">
               <value>
-                <![CDATA[https://www.saucedemo.com/inventory.html]]>
+                <![CDATA[string]]>
               </value>
             </param>
             <param index="3">
               <value>
-                <![CDATA[URLCheck]]>
+                <![CDATA[asc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:40 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:18:51 IST" duration-ms="11404" status="PASS">
+        </test-method> <!-- verifyPerformanceSorting -->
+        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1281" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[standard_user]]>
+                <![CDATA[Name (Z to A)]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[secret_sauce]]>
+                <![CDATA[ .inventory_item_name]]>
               </value>
             </param>
             <param index="2">
               <value>
-                <![CDATA[https://www.saucedemo.com/inventory.html]]>
+                <![CDATA[string]]>
               </value>
             </param>
             <param index="3">
               <value>
-                <![CDATA[URLCheck]]>
+                <![CDATA[desc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:51 IST" name="tearDown" finished-at="2026-04-18T01:18:54 IST" duration-ms="2473" status="PASS">
+        </test-method> <!-- verifyPerformanceSorting -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="985" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:52 IST" name="tearDown" finished-at="2026-04-18T01:18:53 IST" duration-ms="1943" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="1315" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:52 IST" name="tearDown" finished-at="2026-04-18T01:18:54 IST" duration-ms="2110" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="1331" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:53 IST" name="setup" finished-at="2026-04-18T01:19:09 IST" duration-ms="15349" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="1001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:34 IST" name="setup" finished-at="2026-04-22T19:27:37 IST" duration-ms="2550" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:54 IST" name="setup" finished-at="2026-04-18T01:19:09 IST" duration-ms="15074" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:37 IST" name="productPageSetup" finished-at="2026-04-22T19:27:37 IST" duration-ms="461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifyProductPageTitle()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:37 IST" name="verifyProductPageTitle" finished-at="2026-04-22T19:27:37 IST" duration-ms="106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:37 IST" name="tearDown" finished-at="2026-04-22T19:27:38 IST" duration-ms="468" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:38 IST" name="setup" finished-at="2026-04-22T19:27:41 IST" duration-ms="2827" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:54 IST" name="setup" finished-at="2026-04-18T01:19:09 IST" duration-ms="15070" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:41 IST" name="productPageSetup" finished-at="2026-04-22T19:27:41 IST" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifySortingAscendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:41 IST" name="verifySortingAscendingPrices" finished-at="2026-04-22T19:27:42 IST" duration-ms="995" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortingAscendingPrices -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:42 IST" name="tearDown" finished-at="2026-04-22T19:27:42 IST" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:42 IST" name="setup" finished-at="2026-04-22T19:27:44 IST" duration-ms="1922" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:18:57 IST" name="tearDown" finished-at="2026-04-18T01:19:01 IST" duration-ms="3413" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:44 IST" name="productPageSetup" finished-at="2026-04-22T19:27:45 IST" duration-ms="617" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifySortingDescendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:45 IST" name="verifySortingDescendingPrices" finished-at="2026-04-22T19:27:47 IST" duration-ms="1976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortingDescendingPrices -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:47 IST" name="tearDown" finished-at="2026-04-22T19:27:47 IST" duration-ms="435" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:01 IST" name="setup" finished-at="2026-04-18T01:19:11 IST" duration-ms="9692" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:47 IST" name="setup" finished-at="2026-04-22T19:27:49 IST" duration-ms="1934" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:09 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:19:10 IST" duration-ms="813" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[visual_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[/static/media/sl-404.168b1cce10384b857a6f.jpg]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[VISUALCheck]]>
-              </value>
-            </param>
-          </params>
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:49 IST" name="productPageSetup" finished-at="2026-04-22T19:27:50 IST" duration-ms="549" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:09 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:19:10 IST" duration-ms="980" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Epic sadface: Username is required]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[ERRORCheck]]>
-              </value>
-            </param>
-          </params>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifySortingLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:50 IST" name="verifySortingLexicographicalOrder" finished-at="2026-04-22T19:27:50 IST" duration-ms="431" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:09 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:19:10 IST" duration-ms="868" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[error_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[secret_sauce]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[URLCheck]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:10 IST" name="tearDown" finished-at="2026-04-18T01:19:11 IST" duration-ms="1215" status="PASS">
+        </test-method> <!-- verifySortingLexicographicalOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:50 IST" name="tearDown" finished-at="2026-04-22T19:27:51 IST" duration-ms="438" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:10 IST" name="tearDown" finished-at="2026-04-18T01:19:11 IST" duration-ms="1015" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:51 IST" name="setup" finished-at="2026-04-22T19:27:53 IST" duration-ms="1875" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:53 IST" name="productPageSetup" finished-at="2026-04-22T19:27:53 IST" duration-ms="670" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifySortingReverseLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:53 IST" name="verifySortingReverseLexicographicalOrder" finished-at="2026-04-22T19:27:54 IST" duration-ms="501" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySortingReverseLexicographicalOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:54 IST" name="tearDown" finished-at="2026-04-22T19:27:54 IST" duration-ms="505" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:10 IST" name="tearDown" finished-at="2026-04-18T01:19:11 IST" duration-ms="915" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:54 IST" name="setup" finished-at="2026-04-22T19:27:56 IST" duration-ms="2024" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:56 IST" name="productPageSetup" finished-at="2026-04-22T19:27:57 IST" duration-ms="460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifyToggleMenuOperation()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:57 IST" name="verifyToggleMenuOperation" finished-at="2026-04-22T19:27:57 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyToggleMenuOperation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:57 IST" name="tearDown" finished-at="2026-04-22T19:27:57 IST" duration-ms="352" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method signature="multiLoginTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:11 IST" name="multiLoginTest" data-provider="excelData" finished-at="2026-04-18T01:19:11 IST" duration-ms="854" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[standard_user]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[Epic sadface: Password is required]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[ERRORCheck]]>
-              </value>
-            </param>
-          </params>
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:57 IST" name="setup" finished-at="2026-04-22T19:27:59 IST" duration-ms="1892" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- multiLoginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.LoginTests@77d4ac52]" started-at="2026-04-18T01:19:11 IST" name="tearDown" finished-at="2026-04-18T01:19:13 IST" duration-ms="1526" status="PASS">
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:59 IST" name="productPageSetup" finished-at="2026-04-22T19:28:00 IST" duration-ms="586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifyValidProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:28:00 IST" name="verifyValidProductImage" finished-at="2026-04-22T19:28:00 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyValidProductImage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:28:00 IST" name="tearDown" finished-at="2026-04-22T19:28:01 IST" duration-ms="434" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- com.saucedemo.tests.LoginTests -->
-    </test> <!-- Smoke -->
-    <test started-at="2026-04-18T01:19:13 IST" name="Regression" finished-at="2026-04-18T01:19:13 IST" duration-ms="2">
-    </test> <!-- Regression -->
-  </suite> <!-- SauceDemo-Suite -->
+      </class> <!-- com.saucedemo.tests.ProductPageTests -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
 </testng-results>

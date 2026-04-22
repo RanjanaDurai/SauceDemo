@@ -17,16 +17,25 @@ public class ConfigManager
     // -------------------------------------------------------------------------
     private ConfigManager() 
     {
-        String env = System.getProperty("env", "staging");
-        String configFileName = String.format("config-"+env+".properties");
+        String fileName;
+        String env = System.getProperty("env");
+        if (env == null || env.isEmpty()) 
+        {
+            env = "staging";
+        }
+        
+        fileName = "config-" + env + ".properties";
         properties = new Properties();
-        try (InputStream inputStream = getClass().getClassLoader().getResourceAsStream(configFileName)) 
+        String fullResourcePath = "com/saucedemo/resources/" + fileName;
+        
+        System.out.println("DEBUG: Looking for: " + fullResourcePath);
+        try (InputStream inputStream = getClass().getClassLoader().getResourceAsStream(fullResourcePath)) 
         {
             Objects.requireNonNull
             (
                 inputStream,
-                "Config file not found on classpath: " + configFileName
-                + " — did you create src/main/resources/" + configFileName + "?"
+                "Config file not found on classpath: " + fileName
+                + " — did you create src/main/resources/" + fileName + "?"
             );
             properties.load(inputStream);
 
@@ -34,7 +43,7 @@ public class ConfigManager
         catch (IOException e) 
         {
             throw new RuntimeException(
-                "Failed to load config file: " + configFileName, e
+                "Failed to load config file: " + fileName, e
             );
         }
     }

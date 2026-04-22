@@ -1,11 +1,13 @@
 package com.saucedemo.base;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-
+import java.time.*;
 import com.saucedemo.config.ConfigManager;
 
 public class BaseTest
@@ -44,6 +46,21 @@ public class BaseTest
 
         driver.get().manage().window().maximize();
         driver.get().get(appUrl); // Dynamically loads the URL from the properties file
+    }
+
+    public static void waitForNetworkIdle(WebDriver driver) 
+    {
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        JavascriptExecutor js = (JavascriptExecutor) driver;
+
+        wait.until(d -> {
+            long countBefore = (long) js.executeScript("return window.performance.getEntries().length");
+            try { Thread.sleep(500); } catch (InterruptedException e) {}
+            long countAfter = (long) js.executeScript("return window.performance.getEntries().length");
+            return countBefore == countAfter;
+        });
+        
+        System.out.println("LOG: Network is now idle.");
     }
 
     @AfterMethod(alwaysRun = true)

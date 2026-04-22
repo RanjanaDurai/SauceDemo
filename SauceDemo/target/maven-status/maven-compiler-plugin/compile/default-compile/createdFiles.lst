@@ -1,0 +1,6 @@
+com\saucedemo\pages\ProductPage.class
+com\saucedemo\pages\LoginPage.class
+com\saucedemo\utils\Drivers.class
+com\saucedemo\base\BaseTest.class
+com\saucedemo\config\ConfigManager.class
+com\saucedemo\utils\DDTFileHandling.class

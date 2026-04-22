@@ -1,9 +1,11 @@
 package com.saucedemo.utils;
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.firefox.FirefoxOptions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.edge.EdgeOptions;
 import com.saucedemo.config.*;
@@ -250,6 +252,7 @@ public class Drivers
         log.debug("EdgeOptions configured | headless={}", headless);
         return options;
     }
+
 }
     
 

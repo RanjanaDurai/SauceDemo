@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"940a09faf31371a51747026c9d178f0a","name":"Surefire suite","statistic":{"failed":2,"broken":8,"skipped":0,"passed":6,"unknown":0,"total":16}},{"uid":"81f129ac32a49674d3e67a618c2d429d","name":"SauceDemo-Suite","statistic":{"failed":0,"broken":3,"skipped":0,"passed":8,"unknown":0,"total":11}}]}

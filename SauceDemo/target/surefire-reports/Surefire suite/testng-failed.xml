@@ -3,13 +3,14 @@
 <suite name="Failed suite [Surefire suite]" verbose="0">
   <test thread-count="5" name="Surefire test(failed)" verbose="0">
     <classes>
-      <class name="com.saucedemo.tests.LoginTests">
+      <class name="com.saucedemo.tests.ProductPageTests">
         <methods>
+          <include name="verifyToggleMenuOperation"/>
+          <include name="productPageSetup"/>
           <include name="setup"/>
           <include name="tearDown"/>
-          <include name="multiLoginTest"/>
         </methods>
-      </class> <!-- com.saucedemo.tests.LoginTests -->
+      </class> <!-- com.saucedemo.tests.ProductPageTests -->
     </classes>
   </test> <!-- Surefire test(failed) -->
 </suite> <!-- Failed suite [Surefire suite] -->

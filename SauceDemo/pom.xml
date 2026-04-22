@@ -78,11 +78,6 @@
             <version>${webdrivermanager.version}</version>
 
         </dependency>
-        <dependency>
-            <groupId>io.rest-assured</groupId>
-            <artifactId>rest-assured</artifactId>
-            <version>${rest-assured.version}</version>
-        </dependency>
 
         <!-- ============================================================
              TESTNG (Test Framework)
@@ -198,6 +193,14 @@
          just download jars. Plugins control HOW Maven runs your tests.
     ================================================================ -->
     <build>
+        <resources>
+            <resource>
+               <directory>src/main/java</directory>
+                <includes>
+                    <include>com/saucedemo/resources/*.properties</include>
+                </includes>
+            </resource>
+        </resources>
         <plugins>
 
             <!-- ========================================================
@@ -221,9 +224,9 @@
                     <!-- AspectJ weaver MUST be on the JVM argLine for
                          Allure's @Step annotation to capture steps at runtime.
                          Without this, your Allure report shows 0 steps. -->
-                    <argLine>
+                    <!-- <argLine>
                         -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
-                    </argLine>
+                    </argLine> -->
                     <!-- AFTER — safe: only sets env if -Denv was explicitly passed -->
                     <systemPropertyVariables>
                         <env>${env:-staging}</env>
