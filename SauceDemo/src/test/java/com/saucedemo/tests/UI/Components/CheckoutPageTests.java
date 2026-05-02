@@ -38,7 +38,7 @@ public class CheckoutPageTests extends BaseTest
     public void verifyCheckoutInformation(String Scenario, String firstName, String lastName, String postalCode, String expectedError, String Type) 
     {
         checkoutPage.fillCheckoutInformation(firstName, lastName, postalCode);
-        System.out.println("Filled checkout information for: " + Scenario + ", First Name: " + firstName + ", Last Name: " + lastName + ", Postal Code: " + postalCode);
+        System.out.println("Filled checkout information for: " + Scenario + ", First Name: " + firstName + ", Last Name: " + lastName + ", Postal Code: " + postalCode +", Expected Error: " + expectedError+", Actual Error: " + checkoutPage.getErrorMessage());
 
         switch (Type.toUpperCase()) 
         {
