@@ -2,7 +2,6 @@ package com.saucedemo.pages;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.FindBy;
-import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.Select;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.By;
@@ -11,22 +10,15 @@ import java.util.Random;
 import java.util.stream.Collectors;
 import java.util.ArrayList;
 import java.util.List;
+import com.saucedemo.base.BasePage;
 
-public class ProductPage 
+public class ProductPage extends BasePage
 {
-    WebDriver driver;
-
     public ProductPage(WebDriver driver) 
-    {
+    { 
+        super(driver); 
         this.driver = driver;
-        PageFactory.initElements(driver, this); 
     }
-
-    @FindBy(className = "title")
-    private WebElement pageTitle;
-
-    @FindBy(xpath ="//button[text()='Add to cart']")
-    private WebElement addToCartButton;
 
     @FindBy(css="img.inventory_item_img")
     public WebElement Image;
@@ -43,30 +35,9 @@ public class ProductPage
     @FindBy(className = "product_sort_container")
     private WebElement sortDropdown;
 
-    @FindBy(className = "shopping_cart_link")
-    private WebElement shoppingCartLink;
 
     @FindBy(xpath = "//option")
     private WebElement sortOptions;
-
-    @FindBy(id="react-burger-menu-btn")
-    private WebElement menuButton;
-
-    @FindBy(css="shopping_cart_badge")
-    private WebElement cartBadge;
-
-    @FindBy(xpath= "//button[text()='Remove']")
-    private WebElement removeButton;
-
-    public String getPageTitle() 
-    {
-        return pageTitle.getText();
-    }
-
-    public void clickAddToCart() 
-    {
-        addToCartButton.click();
-    }
 
     public String getProductImageSrc() 
     {
@@ -88,29 +59,21 @@ public class ProductPage
         return inventoryItemPrice.getText();
     }
 
-    public void selectSortOption(String option) 
+    public ProductPage selectSortOption(String option) 
     {
         Select dropdown = new Select(sortDropdown);
         dropdown.selectByVisibleText(option);
+        return new ProductPage(driver);
     }
 
-    public void chooseRandomSortOption() 
+    public ProductPage chooseRandomSortOption() 
     {
         sortDropdown.click();
         int optionCount = sortOptions.findElements(By.tagName("option")).size();
         Random random = new Random();
         int i= random.nextInt(optionCount);
         sortOptions.findElements(By.tagName("option")).get(i).click();
-    }
-
-    public void clickShoppingCart() 
-    {
-        shoppingCartLink.click();
-    }
-
-    public void toggleMenu()
-    {
-        menuButton.click();
+        return new ProductPage(driver);
     }
 
     public boolean isMenuVisible() 
@@ -122,16 +85,6 @@ public class ProductPage
     {
         String altText = Image.getAttribute("alt");
         return String.CASE_INSENSITIVE_ORDER.compare(altText, inventoryItemName.getText())==0;
-    }
-
-    public String getCartBadgeCount() 
-    {
-        return cartBadge.getText();
-    }
-
-    public void clickRemoveButton() 
-    {
-        removeButton.click();
     }
 
     public List<String> getAllProductNames()
@@ -171,6 +124,25 @@ public class ProductPage
                         ".map(el => el.innerText.replace('$', '').trim());";
         
         return (List<String>) js.executeScript(script, cssSelector);
+    }
+
+    public boolean isProximityRemoveButtonDisplayed(String productName)
+    {
+        WebElement proximityRemoveButton = driver.findElement(By.xpath("//div[text()='"+productName+"']/ancestor::div[@class='inventory_item']//button[contains(.,'Remove')]"));
+        return proximityRemoveButton.isDisplayed();
+    }
+
+    public boolean isOnCartPage() 
+    {
+        return driver.getTitle().equals("Your Cart");
+    }
+
+    public String getRandomProductName()
+    {
+        List<String> names = getAllProductNames();
+        Random random = new Random();
+        int i= random.nextInt(names.size());
+        return names.get(i);
     }
     
 }

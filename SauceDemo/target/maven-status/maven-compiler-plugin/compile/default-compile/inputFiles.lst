@@ -1,6 +1,11 @@
+C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\base\BasePage.java
 C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\base\BaseTest.java
 C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\config\ConfigManager.java
+C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\pages\CartPage.java
+C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\pages\CheckoutCompletePage.java
+C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\pages\CheckoutPage.java
 C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\pages\LoginPage.java
+C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\pages\OverviewPage.java
 C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\pages\ProductPage.java
 C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\utils\DDTFileHandling.java
 C:\Users\dell\SauceDemo\SauceDemo\src\main\java\com\saucedemo\utils\Drivers.java

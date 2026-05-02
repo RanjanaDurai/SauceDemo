@@ -3,20 +3,14 @@ package com.saucedemo.pages;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
-import org.openqa.selenium.support.PageFactory;
+import com.saucedemo.base.BasePage;
 
-public class LoginPage 
+public class LoginPage extends BasePage
 {
-
- 
-    WebDriver driver;
-
     public LoginPage(WebDriver driver) 
     {
-        this.driver = driver;
-        PageFactory.initElements(driver, this); 
+        super(driver);
     }
-
     @FindBy(id = "user-name")
     private WebElement txtUsername;
 
@@ -26,36 +20,29 @@ public class LoginPage
     @FindBy(id = "login-button")
     private WebElement btnLogin;
 
-    @FindBy(css= "h3[data-test='error']")
-    private WebElement ErrorMessage;
-
     @FindBy(css="inventory_item_img")
     private WebElement firstImage;
 
     
-    public void enterUsername(String user) {
+    private void enterUsername(String user) {
         txtUsername.sendKeys(user);
     }
 
-    public void enterPassword(String pass) {
+    private void enterPassword(String pass) {
         txtPassword.sendKeys(pass);
     }
 
-    public void clickLogin() {
-        btnLogin.click();
+    private void clickLogin() 
+    {
+         btnLogin.click();
     }
 
-    public void loginToApplication(String user, String pass) 
+    public ProductPage loginToApplication(String user, String pass) 
     {
         enterUsername(user);
         enterPassword(pass);
         clickLogin();
-    }
-
-    
-    public String getErrorMessage() 
-    {
-        return ErrorMessage.getText();
+        return new ProductPage(this.driver);
     }
 
     public boolean isInventoryDisplayed() 

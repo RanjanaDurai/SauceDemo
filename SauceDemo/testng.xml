@@ -19,7 +19,8 @@
             </run>
         </groups>
         <packages>
-            <package name="com.saucedemo.tests"/>
+            <package name="com.saucedemo.tests.UI.Components"/>
+            <package name="com.saucedemo.tests.UI.Journeys"/>
         </packages>
     </test>
 

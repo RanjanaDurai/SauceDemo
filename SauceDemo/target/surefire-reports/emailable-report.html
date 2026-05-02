@@ -8,22 +8,155 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Surefire suite</th></tr>
-<tr><td><a href="#t0">Surefire test</a></td><td class="num">12</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">50,076</td><td></td><td></td></tr>
+<tr><th colspan="8">SauceDemo-Suite</th></tr>
+<tr><td><a href="#t0">Smoke</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">13</td><td>Smoke</td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Regression</a></td><td class="num">5</td><td class="num">0</td><td class="num">0</td><td class="num attn">13</td><td class="num">53,051</td><td>Regression</td><td>wip</td></tr>
+<tr><th>Total</th><th class="num">5</th><th class="num">0</th><th class="num">0</th><th class="num attn">13</th><th class="num">53,064</th><th colspan="2"></th></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="12">com.saucedemo.tests.ProductPageTests</td><td><a href="#m0">verifyAccurateProductImage</a></td><td rowspan="1">1776866237869</td><td rowspan="1">212</td></tr><tr class="passedeven"><td><a href="#m1">verifyPerformanceSorting</a></td><td rowspan="4">1776866251927</td><td rowspan="4">1312</td></tr><tr class="passedeven"><td><a href="#m2">verifyPerformanceSorting</a></td></tr><tr class="passedeven"><td><a href="#m3">verifyPerformanceSorting</a></td></tr><tr class="passedeven"><td><a href="#m4">verifyPerformanceSorting</a></td></tr><tr class="passedeven"><td><a href="#m5">verifyProductPageTitle</a></td><td rowspan="1">1776866257636</td><td rowspan="1">106</td></tr><tr class="passedeven"><td><a href="#m6">verifySortingAscendingPrices</a></td><td rowspan="1">1776866261545</td><td rowspan="1">995</td></tr><tr class="passedeven"><td><a href="#m7">verifySortingDescendingPrices</a></td><td rowspan="1">1776866265515</td><td rowspan="1">1976</td></tr><tr class="passedeven"><td><a href="#m8">verifySortingLexicographicalOrder</a></td><td rowspan="1">1776866270419</td><td rowspan="1">431</td></tr><tr class="passedeven"><td><a href="#m9">verifySortingReverseLexicographicalOrder</a></td><td rowspan="1">1776866273841</td><td rowspan="1">501</td></tr><tr class="passedeven"><td><a href="#m10">verifyToggleMenuOperation</a></td><td rowspan="1">1776866277340</td><td rowspan="1">228</td></tr><tr class="passedeven"><td><a href="#m11">verifyValidProductImage</a></td><td rowspan="1">1776866280408</td><td rowspan="1">168</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">SauceDemo-Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4" class="invisible"/></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Regression &#8212; failed</th></tr><tr class="failedeven"><td rowspan="6">com.saucedemo.tests.UI.Components.CheckoutPageTests</td><td><a href="#m0">verifyCheckoutInformation</a></td><td rowspan="6">1777711228359</td><td rowspan="6">1208</td></tr><tr class="failedeven"><td><a href="#m1">verifyCheckoutInformation</a></td></tr><tr class="failedeven"><td><a href="#m2">verifyCheckoutInformation</a></td></tr><tr class="failedeven"><td><a href="#m3">verifyCheckoutInformation</a></td></tr><tr class="failedeven"><td><a href="#m4">verifyCheckoutInformation</a></td></tr><tr class="failedeven"><td><a href="#m5">verifyCheckoutInformation</a></td></tr><tr class="failedodd"><td rowspan="2">com.saucedemo.tests.UI.Components.OverviewTests</td><td><a href="#m6">verifyItemsTotalPriceDetails</a></td><td rowspan="1">1777711231057</td><td rowspan="1">224</td></tr><tr class="failedodd"><td><a href="#m7">verifyTotalPriceAfterTaxDetails</a></td><td rowspan="1">1777711229128</td><td rowspan="1">565</td></tr><tr class="failedeven"><td rowspan="5">com.saucedemo.tests.UI.Components.ProductPageTests</td><td><a href="#m8">verifyAddToCart</a></td><td rowspan="1">1777711236929</td><td rowspan="1">830</td></tr><tr class="failedeven"><td><a href="#m9">verifyNavigationToCartPage</a></td><td rowspan="1">1777711237625</td><td rowspan="1">355</td></tr><tr class="failedeven"><td><a href="#m10">verifyRemoveItem</a></td><td rowspan="1">1777711244324</td><td rowspan="1">351</td></tr><tr class="failedeven"><td><a href="#m11">verifyToggleMenuOperation</a></td><td rowspan="1">1777711244248</td><td rowspan="1">1008</td></tr><tr class="failedeven"><td><a href="#m12">verifyValidProductImage</a></td><td rowspan="1">1777711244156</td><td rowspan="1">481</td></tr><tr><th colspan="4">Regression &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.saucedemo.tests.UI.Components.CartPageTests</td><td><a href="#m13">verifyCartBadgeValue</a></td><td rowspan="1">1777711207617</td><td rowspan="1">2288</td></tr><tr class="passedeven"><td><a href="#m14">verifyItemRemovalFromCart</a></td><td rowspan="1">1777711210057</td><td rowspan="1">644</td></tr><tr class="passedodd"><td rowspan="2">com.saucedemo.tests.UI.Components.CheckoutPageTests</td><td><a href="#m15">verifyCheckoutInformation</a></td><td rowspan="2">1777711210306</td><td rowspan="2">1437</td></tr><tr class="passedodd"><td><a href="#m16">verifyCheckoutInformation</a></td></tr><tr class="passedeven"><td rowspan="1">com.saucedemo.tests.UI.Components.ProductPageTests</td><td><a href="#m17">verifyAccurateProductImage</a></td><td rowspan="1">1777711236759</td><td rowspan="1">622</td></tr></tbody>
 </table>
-<h2>Surefire test</h2><h3 id="m0">com.saucedemo.tests.ProductPageTests#verifyAccurateProductImage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.saucedemo.tests.ProductPageTests#verifyPerformanceSorting</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>Name (A to Z)</td><td> .inventory_item_name</td><td>string</td><td>asc</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">com.saucedemo.tests.ProductPageTests#verifyPerformanceSorting</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>Price (high to low)</td><td>.inventory_item_price</td><td>numeric</td><td>desc</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">com.saucedemo.tests.ProductPageTests#verifyPerformanceSorting</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>Name (Z to A)</td><td> .inventory_item_name</td><td>string</td><td>desc</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">com.saucedemo.tests.ProductPageTests#verifyPerformanceSorting</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th></tr><tr class="param stripe"><td>Price (low to high)</td><td>.inventory_item_price</td><td>numeric</td><td>asc</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m5">com.saucedemo.tests.ProductPageTests#verifyProductPageTitle</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m6">com.saucedemo.tests.ProductPageTests#verifySortingAscendingPrices</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m7">com.saucedemo.tests.ProductPageTests#verifySortingDescendingPrices</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m8">com.saucedemo.tests.ProductPageTests#verifySortingLexicographicalOrder</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m9">com.saucedemo.tests.ProductPageTests#verifySortingReverseLexicographicalOrder</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m10">com.saucedemo.tests.ProductPageTests#verifyToggleMenuOperation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m11">com.saucedemo.tests.ProductPageTests#verifyValidProductImage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Smoke</h2><h2>Regression</h2><h3 id="m0">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>XSS Injection</td><td>&lt;script&gt;alert(&apos;Hacked&apos;)&lt;/script&gt;</td><td>Doe</td><td>012345</td><td>Error: Invalid Characters</td><td>ERRORCheck</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>Invalid Pincode</td><td>standard_first_name</td><td>standard_last_name</td><td>ABCDE</td><td>Error:Invalid Postal Code</td><td>ERRORCheck</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>First Name missing</td><td></td><td>standard_last_name</td><td>000000</td><td>Error: First Name is required</td><td>ERRORCheck</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>Last Name missing</td><td>standard_first_name</td><td></td><td>000000</td><td>Error: Last Name is required</td><td>ERRORCheck</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>SQL Injection</td><td>OR 1=-1--</td><td>Doe</td><td>012345</td><td>Error: Invalid Characters</td><td>ERRORCheck</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>All Values Missing</td><td></td><td></td><td></td><td>Error: First Name is required</td><td>ERRORCheck</td></tr><tr><th colspan="6">Exception</th></tr><tr><td colspan="6"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 11 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.saucedemo.tests.UI.Components.OverviewTests#verifyItemsTotalPriceDetails</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.NullPointerException: Cannot invoke &quot;com.saucedemo.pages.CartPage.getAllCartItemsPrices()&quot; because &quot;this.cartPage&quot; is null
+	at com.saucedemo.pages.OverviewPage.getAllOverviewItemsPrices(OverviewPage.java:78)
+	at com.saucedemo.tests.UI.Components.OverviewTests.verifyItemsTotalPriceDetails(OverviewTests.java:45)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 10 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.saucedemo.tests.UI.Components.OverviewTests#verifyTotalPriceAfterTaxDetails</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Items total price does not match. expected [Item total: $32.39] but found [Total: $32.39]
+	at com.saucedemo.tests.UI.Components.OverviewTests.verifyTotalPriceAfterTaxDetails(OverviewTests.java:52)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.saucedemo.tests.UI.Components.ProductPageTests#verifyAddToCart</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Cart badge count did not update expected [1] but found [0]
+	at com.saucedemo.tests.UI.Components.ProductPageTests.verifyAddToCart(ProductPageTests.java:171)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.saucedemo.tests.UI.Components.ProductPageTests#verifyNavigationToCartPage</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Did not navigate to cart page expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.ProductPageTests.verifyNavigationToCartPage(ProductPageTests.java:180)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 13 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.saucedemo.tests.UI.Components.ProductPageTests#verifyRemoveItem</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: Did not navigate to cart page expected [true] but found [false]
+	at com.saucedemo.tests.UI.Components.ProductPageTests.verifyRemoveItem(ProductPageTests.java:187)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 13 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.saucedemo.tests.UI.Components.ProductPageTests#verifyToggleMenuOperation</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.WebDriverException: Build info: version: &apos;4.28.0&apos;, revision: &apos;ac342546e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fe99e798c463fb382b6d732403ec1355, findElement {using=class name, value=bm-item-list}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 117.0.5938.149, chrome: {chromedriverVersion: 117.0.5938.149 (e3344ddefa1..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55207}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55207/devtoo..., se:cdpVersion: 117.0.5938.149, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fe99e798c463fb382b6d732403ec1355
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:500)
+	at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+	at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$1(JdkHttpClient.java:384)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:430)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094)
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:902)
+	at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:456)
+	... 8 more
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">com.saucedemo.tests.UI.Components.ProductPageTests#verifyValidProductImage</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;img.inventory_item_img&quot;}
+  (Session info: chrome=117.0.5938.149)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.28.0&apos;, revision: &apos;ac342546e9&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fe99e798c463fb382b6d732403ec1355, findElement {using=css selector, value=img.inventory_item_img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 117.0.5938.149, chrome: {chromedriverVersion: 117.0.5938.149 (e3344ddefa1..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55207}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55207/devtoo..., se:cdpVersion: 117.0.5938.149, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fe99e798c463fb382b6d732403ec1355
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy15.getAttribute(Unknown Source)
+	at com.saucedemo.pages.ProductPage.getProductImageSrc(ProductPage.java:44)
+	at com.saucedemo.tests.UI.Components.ProductPageTests.verifyValidProductImage(ProductPageTests.java:41)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 13 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">com.saucedemo.tests.UI.Components.CartPageTests#verifyCartBadgeValue</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m14">com.saucedemo.tests.UI.Components.CartPageTests#verifyItemRemovalFromCart</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>Valid Checkout</td><td>standard_first_name</td><td>standard_last_name</td><td>000000</td><td>https://www.saucedemo.com/checkout-step-two.html</td><td>URLCheck</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">com.saucedemo.tests.UI.Components.CheckoutPageTests#verifyCheckoutInformation</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th><th>Parameter #4</th><th>Parameter #5</th><th>Parameter #6</th></tr><tr class="param stripe"><td>Pincode Missing</td><td>standard_first_name</td><td>standard_last_name</td><td></td><td>Error: Postal Code is required</td><td>ERRORCheck</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m17">com.saucedemo.tests.UI.Components.ProductPageTests#verifyAccurateProductImage</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

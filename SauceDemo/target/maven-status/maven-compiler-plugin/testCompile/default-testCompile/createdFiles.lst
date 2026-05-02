@@ -1,2 +1,6 @@
-com\saucedemo\tests\LoginTests.class
-com\saucedemo\tests\ProductPageTests.class
+com\saucedemo\tests\UI\Components\CheckoutCompleteTests.class
+com\saucedemo\tests\UI\Components\LoginTests.class
+com\saucedemo\tests\UI\Components\ProductPageTests.class
+com\saucedemo\tests\UI\Components\CartPageTests.class
+com\saucedemo\tests\UI\Components\CheckoutPageTests.class
+com\saucedemo\tests\UI\Components\OverviewTests.class

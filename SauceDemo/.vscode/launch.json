@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Debug Current Test (Staging)",
+            "request": "launch",
+            "mainClass": "org.testng.TestNG", // Tells VS Code to use the TestNG engine
+            "projectName": "automation-framework", // Must match the <artifactId> in your pom.xml
+            "vmArgs": [
+                "-Denv=staging",
+                "-Ddataproviderthreadcount=1" // CRITICAL: Set to 1 for debugging!
+            ],
+            "args": [
+                "${file}" // Runs only the file you currently have open in the editor
+            ]
+        },
+        {
+            "type": "java",
+            "name": "Debug Full Suite (Regression)",
+            "request": "launch",
+            "mainClass": "org.testng.TestNG",
+            "projectName": "automation-framework",
+            "vmArgs": [
+                "-Denv=staging",
+                "-Ddataproviderthreadcount=1"
+            ],
+            "args": [
+                "testng.xml" // Runs the whole suite defined in your XML
+            ]
+        }
+    ]
+}

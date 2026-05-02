@@ -1,308 +1,964 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+<testng-results ignored="0" total="18" passed="5" failed="13" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-22T19:27:10 IST" name="Surefire suite" finished-at="2026-04-22T19:28:01 IST" duration-ms="50076">
+  <suite started-at="2026-05-02T14:09:52 IST" name="SauceDemo-Suite" finished-at="2026-05-02T14:10:46 IST" duration-ms="53152">
     <groups>
-      <group name="regression">
-        <method signature="ProductPageTests.verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyPerformanceSorting" class="com.saucedemo.tests.ProductPageTests"/>
-      </group> <!-- regression -->
       <group name="Regression">
-        <method signature="ProductPageTests.verifyAccurateProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyAccurateProductImage" class="com.saucedemo.tests.ProductPageTests"/>
-        <method signature="ProductPageTests.verifySortingAscendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingAscendingPrices" class="com.saucedemo.tests.ProductPageTests"/>
-        <method signature="ProductPageTests.verifySortingDescendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingDescendingPrices" class="com.saucedemo.tests.ProductPageTests"/>
-        <method signature="ProductPageTests.verifySortingLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingLexicographicalOrder" class="com.saucedemo.tests.ProductPageTests"/>
-        <method signature="ProductPageTests.verifySortingReverseLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifySortingReverseLexicographicalOrder" class="com.saucedemo.tests.ProductPageTests"/>
-        <method signature="ProductPageTests.verifyToggleMenuOperation()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyToggleMenuOperation" class="com.saucedemo.tests.ProductPageTests"/>
-        <method signature="ProductPageTests.verifyValidProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyValidProductImage" class="com.saucedemo.tests.ProductPageTests"/>
+        <method signature="CartPageTests.verifyCartBadgeValue()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" name="verifyCartBadgeValue" class="com.saucedemo.tests.UI.Components.CartPageTests"/>
+        <method signature="CartPageTests.verifyItemRemovalFromCart()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" name="verifyItemRemovalFromCart" class="com.saucedemo.tests.UI.Components.CartPageTests"/>
+        <method signature="CheckoutPageTests.verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" name="verifyCheckoutInformation" class="com.saucedemo.tests.UI.Components.CheckoutPageTests"/>
+        <method signature="OverviewTests.verifyItemsTotalPriceDetails()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" name="verifyItemsTotalPriceDetails" class="com.saucedemo.tests.UI.Components.OverviewTests"/>
+        <method signature="OverviewTests.verifyTotalPriceAfterTaxDetails()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" name="verifyTotalPriceAfterTaxDetails" class="com.saucedemo.tests.UI.Components.OverviewTests"/>
+        <method signature="ProductPageTests.verifyAccurateProductImage()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" name="verifyAccurateProductImage" class="com.saucedemo.tests.UI.Components.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyAddToCart()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" name="verifyAddToCart" class="com.saucedemo.tests.UI.Components.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyNavigationToCartPage()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" name="verifyNavigationToCartPage" class="com.saucedemo.tests.UI.Components.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyRemoveItem()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" name="verifyRemoveItem" class="com.saucedemo.tests.UI.Components.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyToggleMenuOperation()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" name="verifyToggleMenuOperation" class="com.saucedemo.tests.UI.Components.ProductPageTests"/>
+        <method signature="ProductPageTests.verifyValidProductImage()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" name="verifyValidProductImage" class="com.saucedemo.tests.UI.Components.ProductPageTests"/>
       </group> <!-- Regression -->
-      <group name="Smoke">
-        <method signature="ProductPageTests.verifyProductPageTitle()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" name="verifyProductPageTitle" class="com.saucedemo.tests.ProductPageTests"/>
-      </group> <!-- Smoke -->
     </groups>
-    <test started-at="2026-04-22T19:27:10 IST" name="Surefire test" finished-at="2026-04-22T19:28:01 IST" duration-ms="50076">
-      <class name="com.saucedemo.tests.ProductPageTests">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:11 IST" name="setup" finished-at="2026-04-22T19:27:17 IST" duration-ms="6105" status="PASS">
+    <test started-at="2026-05-02T14:09:52 IST" name="Smoke" finished-at="2026-05-02T14:09:52 IST" duration-ms="13">
+    </test> <!-- Smoke -->
+    <test started-at="2026-05-02T14:09:53 IST" name="Regression" finished-at="2026-05-02T14:10:46 IST" duration-ms="53051">
+      <class name="com.saucedemo.tests.UI.Components.CartPageTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:09:53 IST" name="setup" finished-at="2026-05-02T14:10:02 IST" duration-ms="9551" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:17 IST" name="productPageSetup" finished-at="2026-04-22T19:27:17 IST" duration-ms="549" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:09:53 IST" name="setup" finished-at="2026-05-02T14:10:02 IST" duration-ms="9484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="cartPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:10:02 IST" name="cartPageSetup" finished-at="2026-05-02T14:10:09 IST" duration-ms="7219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartPageSetup -->
+        <test-method is-config="true" signature="cartPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:10:02 IST" name="cartPageSetup" finished-at="2026-05-02T14:10:07 IST" duration-ms="4865" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartPageSetup -->
+        <test-method signature="verifyCartBadgeValue()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:10:07 IST" name="verifyCartBadgeValue" finished-at="2026-05-02T14:10:09 IST" duration-ms="2288" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartBadgeValue -->
+        <test-method signature="verifyItemRemovalFromCart()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:10:10 IST" name="verifyItemRemovalFromCart" finished-at="2026-05-02T14:10:10 IST" duration-ms="644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyItemRemovalFromCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:10:10 IST" name="tearDown" finished-at="2026-05-02T14:10:13 IST" duration-ms="2991" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CartPageTests@275fe372]" started-at="2026-05-02T14:10:10 IST" name="tearDown" finished-at="2026-05-02T14:10:13 IST" duration-ms="3248" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.saucedemo.tests.UI.Components.CartPageTests -->
+      <class name="com.saucedemo.tests.UI.Components.CheckoutPageTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:09:54 IST" name="setup" finished-at="2026-05-02T14:10:02 IST" duration-ms="7784" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:09:54 IST" name="setup" finished-at="2026-05-02T14:10:02 IST" duration-ms="7873" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:09:54 IST" name="setup" finished-at="2026-05-02T14:10:02 IST" duration-ms="7709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:09:54 IST" name="setup" finished-at="2026-05-02T14:10:02 IST" duration-ms="7879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:02 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:10 IST" duration-ms="8606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:02 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:10 IST" duration-ms="8459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:02 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:10 IST" duration-ms="7929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:02 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:10 IST" duration-ms="8574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:10 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:11 IST" duration-ms="1437" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Valid Checkout]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[standard_first_name]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[standard_last_name]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[000000]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[https://www.saucedemo.com/checkout-step-two.html]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[URLCheck]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:10 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:12 IST" duration-ms="1348" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[First Name missing]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[standard_last_name]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[000000]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error: First Name is required]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:80)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:17)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:10 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:12 IST" duration-ms="1345" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Last Name missing]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[standard_first_name]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[000000]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error: Last Name is required]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:80)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:17)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:10 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:12 IST" duration-ms="1231" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Pincode Missing]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[standard_first_name]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[standard_last_name]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error: Postal Code is required]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:11 IST" name="tearDown" finished-at="2026-05-02T14:10:13 IST" duration-ms="1375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:12 IST" name="tearDown" finished-at="2026-05-02T14:10:14 IST" duration-ms="2082" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:12 IST" name="tearDown" finished-at="2026-05-02T14:10:14 IST" duration-ms="1882" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:12 IST" name="tearDown" finished-at="2026-05-02T14:10:14 IST" duration-ms="1821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:13 IST" name="setup" finished-at="2026-05-02T14:10:18 IST" duration-ms="5000" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:14 IST" name="setup" finished-at="2026-05-02T14:10:21 IST" duration-ms="7489" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:14 IST" name="setup" finished-at="2026-05-02T14:10:23 IST" duration-ms="9610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:14 IST" name="setup" finished-at="2026-05-02T14:10:20 IST" duration-ms="6314" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:18 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:25 IST" duration-ms="7206" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:20 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:25 IST" duration-ms="4830" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:21 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:28 IST" duration-ms="6794" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method is-config="true" signature="checkoutPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:23 IST" name="checkoutPageSetup" finished-at="2026-05-02T14:10:29 IST" duration-ms="6030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutPageSetup -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:25 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:28 IST" duration-ms="2777" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[All Values Missing]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error: First Name is required]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:80)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:17)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:25 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:27 IST" duration-ms="2567" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[SQL Injection]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[OR 1=-1--]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[012345]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error: Invalid Characters]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:80)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:17)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:27 IST" name="tearDown" finished-at="2026-05-02T14:10:30 IST" duration-ms="2391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:28 IST" name="tearDown" finished-at="2026-05-02T14:10:32 IST" duration-ms="4167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:28 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:29 IST" duration-ms="1208" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[XSS Injection]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[<script>alert('Hacked')</script>]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Doe]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[012345]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error: Invalid Characters]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:80)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:17)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:29 IST" name="tearDown" finished-at="2026-05-02T14:10:32 IST" duration-ms="2608" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="verifyCheckoutInformation(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:29 IST" name="verifyCheckoutInformation" data-provider="excelDataforCheckout" finished-at="2026-05-02T14:10:30 IST" duration-ms="1155" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Invalid Pincode]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[standard_first_name]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[standard_last_name]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[ABCDE]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Error:Invalid Postal Code]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[ERRORCheck]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at org.testng.Assert.assertTrue(Assert.java:67)
+at com.saucedemo.tests.UI.Components.CheckoutPageTests.verifyCheckoutInformation(CheckoutPageTests.java:50)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:80)
+at org.testng.internal.invokers.TestMethodWithDataProviderMethodWorker.call(TestMethodWithDataProviderMethodWorker.java:17)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutInformation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.CheckoutPageTests@42a9e5d1]" started-at="2026-05-02T14:10:30 IST" name="tearDown" finished-at="2026-05-02T14:10:32 IST" duration-ms="1290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.saucedemo.tests.UI.Components.CheckoutPageTests -->
+      <class name="com.saucedemo.tests.UI.Components.ProductPageTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:31 IST" name="setup" finished-at="2026-05-02T14:10:35 IST" duration-ms="3575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:32 IST" name="setup" finished-at="2026-05-02T14:10:35 IST" duration-ms="3741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:32 IST" name="setup" finished-at="2026-05-02T14:10:36 IST" duration-ms="3895" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:35 IST" name="productPageSetup" finished-at="2026-05-02T14:10:36 IST" duration-ms="1218" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- productPageSetup -->
-        <test-method signature="verifyAccurateProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:17 IST" name="verifyAccurateProductImage" finished-at="2026-04-22T19:27:18 IST" duration-ms="212" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:35 IST" name="productPageSetup" finished-at="2026-05-02T14:10:36 IST" duration-ms="957" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:36 IST" name="productPageSetup" finished-at="2026-05-02T14:10:37 IST" duration-ms="1396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productPageSetup -->
+        <test-method signature="verifyAccurateProductImage()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:36 IST" name="verifyAccurateProductImage" finished-at="2026-05-02T14:10:37 IST" duration-ms="622" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAccurateProductImage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:18 IST" name="tearDown" finished-at="2026-04-22T19:27:18 IST" duration-ms="549" status="PASS">
+        <test-method signature="verifyAddToCart()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:36 IST" name="verifyAddToCart" finished-at="2026-05-02T14:10:37 IST" duration-ms="830" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Cart badge count did not update expected [1] but found [0]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Cart badge count did not update expected [1] but found [0]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.saucedemo.tests.UI.Components.ProductPageTests.verifyAddToCart(ProductPageTests.java:171)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:37 IST" name="tearDown" finished-at="2026-05-02T14:10:38 IST" duration-ms="1515" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6889" status="PASS">
+        <test-method signature="verifyNavigationToCartPage()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:37 IST" name="verifyNavigationToCartPage" finished-at="2026-05-02T14:10:37 IST" duration-ms="355" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Did not navigate to cart page expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Did not navigate to cart page expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.saucedemo.tests.UI.Components.ProductPageTests.verifyNavigationToCartPage(ProductPageTests.java:180)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6880" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6901" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:19 IST" name="setup" finished-at="2026-04-22T19:27:26 IST" duration-ms="6838" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="5108" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="4982" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="5113" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:26 IST" name="productPageSetup" finished-at="2026-04-22T19:27:31 IST" duration-ms="5084" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1415" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Price (high to low)]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[.inventory_item_price]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[numeric]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[desc]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPerformanceSorting -->
-        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1412" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Price (low to high)]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[.inventory_item_price]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[numeric]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[asc]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPerformanceSorting -->
-        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1312" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Name (A to Z)]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[ .inventory_item_name]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[string]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[asc]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPerformanceSorting -->
-        <test-method signature="verifyPerformanceSorting(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:31 IST" name="verifyPerformanceSorting" data-provider="excelDataforSorting" finished-at="2026-04-22T19:27:33 IST" duration-ms="1281" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Name (Z to A)]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA[ .inventory_item_name]]>
-              </value>
-            </param>
-            <param index="2">
-              <value>
-                <![CDATA[string]]>
-              </value>
-            </param>
-            <param index="3">
-              <value>
-                <![CDATA[desc]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyPerformanceSorting -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="985" status="PASS">
+        </test-method> <!-- verifyNavigationToCartPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:37 IST" name="tearDown" finished-at="2026-05-02T14:10:38 IST" duration-ms="1166" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="1315" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:37 IST" name="tearDown" finished-at="2026-05-02T14:10:38 IST" duration-ms="875" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="1331" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:33 IST" name="tearDown" finished-at="2026-04-22T19:27:34 IST" duration-ms="1001" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:34 IST" name="setup" finished-at="2026-04-22T19:27:37 IST" duration-ms="2550" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:38 IST" name="setup" finished-at="2026-05-02T14:10:42 IST" duration-ms="4048" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:37 IST" name="productPageSetup" finished-at="2026-04-22T19:27:37 IST" duration-ms="461" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method signature="verifyProductPageTitle()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:37 IST" name="verifyProductPageTitle" finished-at="2026-04-22T19:27:37 IST" duration-ms="106" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyProductPageTitle -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:37 IST" name="tearDown" finished-at="2026-04-22T19:27:38 IST" duration-ms="468" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:38 IST" name="setup" finished-at="2026-04-22T19:27:41 IST" duration-ms="2827" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:38 IST" name="setup" finished-at="2026-05-02T14:10:42 IST" duration-ms="4007" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:41 IST" name="productPageSetup" finished-at="2026-04-22T19:27:41 IST" duration-ms="460" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method signature="verifySortingAscendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:41 IST" name="verifySortingAscendingPrices" finished-at="2026-04-22T19:27:42 IST" duration-ms="995" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySortingAscendingPrices -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:42 IST" name="tearDown" finished-at="2026-04-22T19:27:42 IST" duration-ms="426" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:42 IST" name="setup" finished-at="2026-04-22T19:27:44 IST" duration-ms="1922" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:38 IST" name="setup" finished-at="2026-05-02T14:10:43 IST" duration-ms="4191" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:44 IST" name="productPageSetup" finished-at="2026-04-22T19:27:45 IST" duration-ms="617" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:42 IST" name="productPageSetup" finished-at="2026-05-02T14:10:44 IST" duration-ms="1314" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- productPageSetup -->
-        <test-method signature="verifySortingDescendingPrices()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:45 IST" name="verifySortingDescendingPrices" finished-at="2026-04-22T19:27:47 IST" duration-ms="1976" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySortingDescendingPrices -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:47 IST" name="tearDown" finished-at="2026-04-22T19:27:47 IST" duration-ms="435" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:47 IST" name="setup" finished-at="2026-04-22T19:27:49 IST" duration-ms="1934" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:49 IST" name="productPageSetup" finished-at="2026-04-22T19:27:50 IST" duration-ms="549" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:42 IST" name="productPageSetup" finished-at="2026-05-02T14:10:44 IST" duration-ms="1389" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- productPageSetup -->
-        <test-method signature="verifySortingLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:50 IST" name="verifySortingLexicographicalOrder" finished-at="2026-04-22T19:27:50 IST" duration-ms="431" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySortingLexicographicalOrder -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:50 IST" name="tearDown" finished-at="2026-04-22T19:27:51 IST" duration-ms="438" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:51 IST" name="setup" finished-at="2026-04-22T19:27:53 IST" duration-ms="1875" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:53 IST" name="productPageSetup" finished-at="2026-04-22T19:27:53 IST" duration-ms="670" status="PASS">
+        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:43 IST" name="productPageSetup" finished-at="2026-05-02T14:10:44 IST" duration-ms="1029" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- productPageSetup -->
-        <test-method signature="verifySortingReverseLexicographicalOrder()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:53 IST" name="verifySortingReverseLexicographicalOrder" finished-at="2026-04-22T19:27:54 IST" duration-ms="501" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySortingReverseLexicographicalOrder -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:54 IST" name="tearDown" finished-at="2026-04-22T19:27:54 IST" duration-ms="505" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:54 IST" name="setup" finished-at="2026-04-22T19:27:56 IST" duration-ms="2024" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:56 IST" name="productPageSetup" finished-at="2026-04-22T19:27:57 IST" duration-ms="460" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method signature="verifyToggleMenuOperation()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:57 IST" name="verifyToggleMenuOperation" finished-at="2026-04-22T19:27:57 IST" duration-ms="228" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyToggleMenuOperation -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:57 IST" name="tearDown" finished-at="2026-04-22T19:27:57 IST" duration-ms="352" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:57 IST" name="setup" finished-at="2026-04-22T19:27:59 IST" duration-ms="1892" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method is-config="true" signature="productPageSetup()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:27:59 IST" name="productPageSetup" finished-at="2026-04-22T19:28:00 IST" duration-ms="586" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- productPageSetup -->
-        <test-method signature="verifyValidProductImage()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:28:00 IST" name="verifyValidProductImage" finished-at="2026-04-22T19:28:00 IST" duration-ms="168" status="PASS">
+        <test-method signature="verifyValidProductImage()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:44 IST" name="verifyValidProductImage" finished-at="2026-05-02T14:10:44 IST" duration-ms="481" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"img.inventory_item_img"}
+  (Session info: chrome=117.0.5938.149)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.0', revision: 'ac342546e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fe99e798c463fb382b6d732403ec1355, findElement {using=css selector, value=img.inventory_item_img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 117.0.5938.149, chrome: {chromedriverVersion: 117.0.5938.149 (e3344ddefa1..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55207}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55207/devtoo..., se:cdpVersion: 117.0.5938.149, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fe99e798c463fb382b6d732403ec1355]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"img.inventory_item_img"}
+  (Session info: chrome=117.0.5938.149)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.28.0', revision: 'ac342546e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fe99e798c463fb382b6d732403ec1355, findElement {using=css selector, value=img.inventory_item_img}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 117.0.5938.149, chrome: {chromedriverVersion: 117.0.5938.149 (e3344ddefa1..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55207}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55207/devtoo..., se:cdpVersion: 117.0.5938.149, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fe99e798c463fb382b6d732403ec1355
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy15.getAttribute(Unknown Source)
+at com.saucedemo.pages.ProductPage.getProductImageSrc(ProductPage.java:44)
+at com.saucedemo.tests.UI.Components.ProductPageTests.verifyValidProductImage(ProductPageTests.java:41)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyValidProductImage -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.ProductPageTests@60641ec8]" started-at="2026-04-22T19:28:00 IST" name="tearDown" finished-at="2026-04-22T19:28:01 IST" duration-ms="434" status="PASS">
+        <test-method signature="verifyToggleMenuOperation()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:44 IST" name="verifyToggleMenuOperation" finished-at="2026-05-02T14:10:45 IST" duration-ms="1008" status="FAIL">
+          <exception class="org.openqa.selenium.WebDriverException">
+            <message>
+              <![CDATA[Build info: version: '4.28.0', revision: 'ac342546e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fe99e798c463fb382b6d732403ec1355, findElement {using=class name, value=bm-item-list}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 117.0.5938.149, chrome: {chromedriverVersion: 117.0.5938.149 (e3344ddefa1..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55207}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55207/devtoo..., se:cdpVersion: 117.0.5938.149, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fe99e798c463fb382b6d732403ec1355]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.WebDriverException: Build info: version: '4.28.0', revision: 'ac342546e9'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [fe99e798c463fb382b6d732403ec1355, findElement {using=class name, value=bm-item-list}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 117.0.5938.149, chrome: {chromedriverVersion: 117.0.5938.149 (e3344ddefa1..., userDataDir: C:\Users\dell\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55207}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55207/devtoo..., se:cdpVersion: 117.0.5938.149, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: fe99e798c463fb382b6d732403ec1355
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:500)
+at org.openqa.selenium.remote.http.AddSeleniumUserAgent.lambda$apply$0(AddSeleniumUserAgent.java:42)
+at org.openqa.selenium.remote.http.Filter.lambda$andFinally$1(Filter.java:55)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.lambda$executeAsync$1(JdkHttpClient.java:384)
+at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: java.lang.InterruptedException
+at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:430)
+at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2094)
+at java.net.http/jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:902)
+at java.net.http/jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133)
+at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute0(JdkHttpClient.java:456)
+... 8 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.WebDriverException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyToggleMenuOperation -->
+        <test-method signature="verifyRemoveItem()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:44 IST" name="verifyRemoveItem" finished-at="2026-05-02T14:10:44 IST" duration-ms="351" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Did not navigate to cart page expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Did not navigate to cart page expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.saucedemo.tests.UI.Components.ProductPageTests.verifyRemoveItem(ProductPageTests.java:187)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRemoveItem -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:44 IST" name="tearDown" finished-at="2026-05-02T14:10:45 IST" duration-ms="1046" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-      </class> <!-- com.saucedemo.tests.ProductPageTests -->
-    </test> <!-- Surefire test -->
-  </suite> <!-- Surefire suite -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:44 IST" name="tearDown" finished-at="2026-05-02T14:10:45 IST" duration-ms="1006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.ProductPageTests@6b54655f]" started-at="2026-05-02T14:10:45 IST" name="tearDown" finished-at="2026-05-02T14:10:46 IST" duration-ms="843" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.saucedemo.tests.UI.Components.ProductPageTests -->
+      <class name="com.saucedemo.tests.UI.Components.OverviewTests">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:13 IST" name="setup" finished-at="2026-05-02T14:10:18 IST" duration-ms="4970" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:13 IST" name="setup" finished-at="2026-05-02T14:10:20 IST" duration-ms="6560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="overviewPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:18 IST" name="overviewPageSetup" finished-at="2026-05-02T14:10:31 IST" duration-ms="12992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overviewPageSetup -->
+        <test-method is-config="true" signature="overviewPageSetup()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:20 IST" name="overviewPageSetup" finished-at="2026-05-02T14:10:29 IST" duration-ms="8592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- overviewPageSetup -->
+        <test-method signature="verifyTotalPriceAfterTaxDetails()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:29 IST" name="verifyTotalPriceAfterTaxDetails" finished-at="2026-05-02T14:10:29 IST" duration-ms="565" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Items total price does not match. expected [Item total: $32.39] but found [Total: $32.39]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Items total price does not match. expected [Item total: $32.39] but found [Total: $32.39]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.saucedemo.tests.UI.Components.OverviewTests.verifyTotalPriceAfterTaxDetails(OverviewTests.java:52)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTotalPriceAfterTaxDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:29 IST" name="tearDown" finished-at="2026-05-02T14:10:32 IST" duration-ms="2520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="verifyItemsTotalPriceDetails()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:31 IST" name="verifyItemsTotalPriceDetails" finished-at="2026-05-02T14:10:31 IST" duration-ms="224" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.saucedemo.pages.CartPage.getAllCartItemsPrices()" because "this.cartPage" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.saucedemo.pages.CartPage.getAllCartItemsPrices()" because "this.cartPage" is null
+at com.saucedemo.pages.OverviewPage.getAllOverviewItemsPrices(OverviewPage.java:78)
+at com.saucedemo.tests.UI.Components.OverviewTests.verifyItemsTotalPriceDetails(OverviewTests.java:45)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyItemsTotalPriceDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.saucedemo.tests.UI.Components.OverviewTests@773cbf4f]" started-at="2026-05-02T14:10:31 IST" name="tearDown" finished-at="2026-05-02T14:10:31 IST" duration-ms="663" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.saucedemo.tests.UI.Components.OverviewTests -->
+    </test> <!-- Regression -->
+  </suite> <!-- SauceDemo-Suite -->
 </testng-results>
