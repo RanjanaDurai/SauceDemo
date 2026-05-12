@@ -8,11 +8,15 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import java.time.*;
+import java.util.HashMap;
+import java.util.Map;
+
 import com.saucedemo.config.ConfigManager;
 
 public class BaseTest
 {
     protected static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+    private static ThreadLocal<Map<String, Object>> pages = ThreadLocal.withInitial(HashMap::new);
 
     public static WebDriver getDriver() 
     {
@@ -40,12 +44,29 @@ public class BaseTest
                 options.addArguments("--remote-allow-origins=*");
                 options.setCapability("browserVersion", "117");
                 driver.set(new ChromeDriver(options));
-        } else if (browserName.equalsIgnoreCase("firefox")) {
+        } 
+        else if (browserName.equalsIgnoreCase("firefox")) 
+        {
             driver.set(new FirefoxDriver());
         }
 
         driver.get().manage().window().maximize();
-        driver.get().get(appUrl); // Dynamically loads the URL from the properties file
+        driver.get().get(appUrl); 
+    }
+    
+    @SuppressWarnings("unchecked")
+    public static <T> T getPage(Class<T> pageClass) {
+        String className = pageClass.getName();
+        if (!pages.get().containsKey(className)) {
+            try 
+            {
+                T page = pageClass.getDeclaredConstructor(WebDriver.class).newInstance(getDriver());
+                pages.get().put(className, page);
+            } catch (Exception e) {
+                throw new RuntimeException("Failed to instantiate page: " + className);
+            }
+        }
+        return (T) pages.get().get(className);
     }
 
     public static void waitForNetworkIdle(WebDriver driver) 
@@ -68,6 +89,7 @@ public class BaseTest
         if (driver.get() != null) {
             driver.get().quit();
             driver.remove();
+            pages.remove();
         }
     }
 

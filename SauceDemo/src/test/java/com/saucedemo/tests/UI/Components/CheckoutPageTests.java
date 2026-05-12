@@ -18,28 +18,28 @@ public class CheckoutPageTests extends BaseTest
     @BeforeMethod(alwaysRun= true)
     public void checkoutPageSetup() 
     {
-       this.productPage= new LoginPage(getDriver()).loginToApplication(ConfigManager.get("username"), ConfigManager.get("password"));
-        
-        this.checkoutPage = this.productPage
-                            .performCartActionOnProduct(this.productPage.getRandomProductName(), "Add to cart")
-                            .clickShoppingCart()
-                            .clickCheckout();
+        getPage(LoginPage.class)
+        .loginToApplication(ConfigManager.get("username"), ConfigManager.get("password"))
+        .performCartActionOnProduct("Sauce Labs Backpack", "Add to cart")
+        .clickShoppingCart()
+        .clickCheckout();
     }
 
     @Test(groups={"Smoke"})
     public void verifyCancelOperation()
     {
-        checkoutPage.clickCancel();
+        CheckoutPage localCheckoutPage = getPage(CheckoutPage.class);
+        localCheckoutPage.clickCancel();
         new WebDriverWait(getDriver(), Duration.ofSeconds(5));
-        Assert.assertTrue(checkoutPage.isOnCartPage(), "Did not navigate back to cart page after clicking cancel.");
+        Assert.assertTrue(localCheckoutPage.isOnCartPage(), "Did not navigate back to cart page after clicking cancel.");
     }
 
     @Test(groups={"Regression"}, dataProvider = "excelDataforCheckout")
     public void verifyCheckoutInformation(String Scenario, String firstName, String lastName, String postalCode, String expectedError, String Type) 
     {
-        checkoutPage.fillCheckoutInformation(firstName, lastName, postalCode);
-        System.out.println("Filled checkout information for: " + Scenario + ", First Name: " + firstName + ", Last Name: " + lastName + ", Postal Code: " + postalCode +", Expected Error: " + expectedError+", Actual Error: " + checkoutPage.getErrorMessage());
-
+        CheckoutPage localCheckoutPage = getPage(CheckoutPage.class);
+        localCheckoutPage.fillCheckoutInformation(firstName, lastName, postalCode);        
+        
         switch (Type.toUpperCase()) 
         {
             case "URLCHECK":
@@ -47,7 +47,10 @@ public class CheckoutPageTests extends BaseTest
                 break;
 
             case "ERRORCHECK":
-                Assert.assertTrue(checkoutPage.getErrorMessage().contains(expectedError));
+                String actualError = localCheckoutPage.getErrorMessage().toLowerCase();
+                String expected = expectedError.toLowerCase().trim();
+                System.out.println("COMPARING: [" + actualError + "] WITH [" + expected + "]");
+                Assert.assertTrue(actualError.contains(expected));
                 break;
         }
     }

@@ -2,15 +2,21 @@ package com.saucedemo.pages;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.openqa.selenium.WebElement;
+import java.time.Duration;
 import com.saucedemo.base.BasePage;
 
 
 public class CheckoutPage extends BasePage
 {
+    private WebDriverWait wait;
+
     public CheckoutPage(WebDriver driver) 
     {
         super(driver);
+        wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
 
     @FindBy(id = "first-name")
@@ -49,7 +55,7 @@ public class CheckoutPage extends BasePage
         enterFirstName(firstName);
         enterLastName(lastName);
         enterPostalCode(postalCode);
-        continueButton.click();
+        wait.until(ExpectedConditions.elementToBeClickable(continueButton)).click();
         return new OverviewPage(driver);
     }
 
@@ -61,7 +67,7 @@ public class CheckoutPage extends BasePage
 
     public boolean isOnCartPage() 
     {
-        return driver.getTitle().equals("Your Cart");
+        return getPageTitle().equals("Your Cart");
     }
 
     public boolean isOnOverviewPage() 

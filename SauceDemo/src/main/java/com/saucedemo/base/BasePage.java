@@ -3,6 +3,10 @@ package com.saucedemo.base;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.*;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.FluentWait;
+import org.openqa.selenium.support.ui.WebDriverWait;
+
 import com.saucedemo.pages.*;
 
 import org.openqa.selenium.WebElement;
@@ -41,14 +45,12 @@ public class BasePage
 
     public String getErrorMessage() 
     {
-        try 
-        {
-            return driver.findElement(By.cssSelector("h3[data-test='error']")).getText();
-        } 
-        catch (Exception e) 
-        {
-            return "";
-        }
+        FluentWait<WebDriver> wait = new FluentWait<>(driver);
+        By errorLocator = By.xpath("//h3[@data-test='error']");
+        wait.until(ExpectedConditions.visibilityOfElementLocated(errorLocator));
+        wait.until(d -> !d.findElement(errorLocator).getText().trim().isEmpty());
+            
+        return driver.findElement(errorLocator).getText();         
     }
     
     public CartPage clickShoppingCart() 

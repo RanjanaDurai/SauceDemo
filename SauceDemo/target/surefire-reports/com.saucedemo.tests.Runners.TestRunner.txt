@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: com.saucedemo.tests.Runners.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 4.323 s <<< FAILURE! -- in com.saucedemo.tests.Runners.TestRunner
+com.saucedemo.tests.Runners.TestRunner.runScenario["Standard user completes a purchase", "End to End Checkout Journey"](1) -- Time elapsed: 0.901 s <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.SearchContext.findElement(org.openqa.selenium.By)" because "this.searchContext" is null
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy25.sendKeys(Unknown Source)
+	at com.saucedemo.pages.LoginPage.enterUsername(LoginPage.java:28)
+	at com.saucedemo.pages.LoginPage.loginToApplication(LoginPage.java:42)
+	at com.saucedemo.tests.Stepdefs.CheckoutSteps.login(CheckoutSteps.java:18)
+	at ✽.I am logged into the application with standard credentials(file:///C:/Users/dell/SauceDemo/SauceDemo/src/test/resources/Features/CheckoutJourney.feature:5)
+

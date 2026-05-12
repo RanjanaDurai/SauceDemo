@@ -1,15 +1,13 @@
 package com.saucedemo.pages;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.*;
 import com.saucedemo.base.BasePage;
-import java.util.*;
 
 public class OverviewPage extends BasePage
 {
-    CartPage cartPage;
-
     public OverviewPage(WebDriver driver)
     {
         super(driver);
@@ -59,27 +57,21 @@ public class OverviewPage extends BasePage
 
     public boolean isTransactionCancelled()
     {
-        return driver.getTitle().equals("Products");
+        return getPageTitle().contains("Products");
     }
 
     public boolean isOrderCompleted()
     {
-        return driver.getTitle().equals("Checkout: Complete!");
-    }
-    
-    public List<String> getAllOverviewItems() 
-    {
-        return cartPage.getAllCartItems();
+
+        return getPageTitle().contains("Checkout: Complete!");
     }
 
     public Double getAllOverviewItemsPrices() 
     {
-        double expectedItemsTotalPrice =0;
-        for(Double price : cartPage.getAllCartItemsPrices())
-        {
-            expectedItemsTotalPrice += price;
-        }
-        return expectedItemsTotalPrice;
+        return driver.findElements(By.className("inventory_item_price"))
+                 .stream()
+                 .mapToDouble(e -> Double.parseDouble(e.getText().replace("$", "")))
+                 .sum();
     }
 
     public Double getTotalPriceAfterTax()

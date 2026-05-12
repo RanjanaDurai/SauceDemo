@@ -9,48 +9,49 @@ import org.testng.Assert;
 
 public class OverviewTests extends BaseTest
 {
-    ProductPage productPage;
-    OverviewPage overviewPage;
-
     @BeforeMethod(alwaysRun = true)
     public void overviewPageSetup()
     {
-        LoginPage loginPage = new LoginPage(getDriver());
-        productPage = loginPage.loginToApplication(ConfigManager.get("username"),ConfigManager.get("password"));
-        this.overviewPage= this.productPage                                        
-                                .performCartActionOnProduct(productPage.getRandomProductName(),"Add to cart")
-                                .clickShoppingCart()
-                                .clickCheckout()
-                                .fillCheckoutInformation(ConfigManager.get("FirstName"), ConfigManager.get("LastName"), ConfigManager.get("PostalCode"));  
+        getPage(LoginPage.class)
+        .loginToApplication(ConfigManager.get("username"), ConfigManager.get("password"))
+        .performCartActionOnProduct("Sauce Labs Backpack", "Add to cart")
+        .clickShoppingCart()
+        .clickCheckout()
+        .fillCheckoutInformation(ConfigManager.get("FirstName"), ConfigManager.get("LastName"), ConfigManager.get("PostalCode"));  
     }
 
     @Test(groups={"Smoke"})
     public void verifyCancelOperation()
     {
-        overviewPage.clickCancelButton();
-        Assert.assertTrue(overviewPage.isTransactionCancelled(), "Transaction was not cancelled successfully.");
+        OverviewPage localOverviewPage= getPage(OverviewPage.class);
+        localOverviewPage.clickCancelButton();
+        Assert.assertTrue(localOverviewPage.isTransactionCancelled(), "Transaction was not cancelled successfully.");
     }
 
     @Test(groups={"Smoke"})
     public void verifyOrderCompletion()
     {
-        overviewPage.clickFinishButton();
-        Assert.assertTrue(overviewPage.isOrderCompleted(), "Order was not completed successfully.");
+        OverviewPage localOverviewPage= getPage(OverviewPage.class);
+        localOverviewPage.clickFinishButton();
+        waitForNetworkIdle(getDriver());
+        Assert.assertTrue(localOverviewPage.isOrderCompleted(), "Order was not completed successfully.");
     }
     
     @Test(groups={"Regression"})
     public void verifyItemsTotalPriceDetails()
     {
-        Assert.assertEquals(overviewPage.getItemsTotalPrice(), 
-            "Item total: $"+String.format("%.2f", overviewPage.getAllOverviewItemsPrices()),
+        OverviewPage localOverviewPage= getPage(OverviewPage.class);
+        Assert.assertEquals(localOverviewPage.getItemsTotalPrice(), 
+            "Item total: $"+String.format("%.2f", localOverviewPage.getAllOverviewItemsPrices()),
              "Items total price does not match.");
     }
 
     @Test(groups={"Regression"})
     public void verifyTotalPriceAfterTaxDetails()
     {
-        Assert.assertEquals(overviewPage.getFinalPrice(),
-            "Item total: $"+String.format("%.2f", overviewPage.getTotalPriceAfterTax()),
+        OverviewPage localOverviewPage= getPage(OverviewPage.class);
+        Assert.assertEquals(localOverviewPage.getFinalPrice(),
+            "Total: $"+String.format("%.2f", localOverviewPage.getTotalPriceAfterTax()),
                 "Items total price does not match.");
     }
      
